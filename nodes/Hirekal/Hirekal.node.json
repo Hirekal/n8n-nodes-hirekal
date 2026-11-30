@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-hirekal",
+	"node": "n8n-nodes-hirekal.hirekal",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
